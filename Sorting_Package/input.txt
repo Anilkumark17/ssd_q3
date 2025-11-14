@@ -1,0 +1,4 @@
+algorithm: bubble
+order: ascending
+size: 20
+list: 87 56 59 3 40 97 42 94 80 73 77 71 66 72 75 50 35 15 27 41

@@ -1,0 +1,20 @@
+# Python cache folders
+__pycache__/
+*.pyc
+
+# pytest cache
+.pytest_cache/
+
+# VS Code editor settings
+.vscode/
+
+# Reports folder (outputs and logs)
+reports/*
+
+# OS/system files
+.DS_Store
+Thumbs.db
+
+# Virtual environments (if any)
+venv/
+.env/
