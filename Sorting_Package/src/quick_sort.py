@@ -1,29 +1,35 @@
+"""Quick sort implementation module."""
+
+from Sorting_Package.src.parent_abc import SortingAlgorithm
 
 
-from .parent_abc import BaseSort
+class QuickSort(SortingAlgorithm):
+    """Implements the quick sort algorithm."""
 
+    @staticmethod
+    def sort(arr):
+        """Sort array using quick sort algorithm.
 
-class QuickSort(BaseSort):
-
-    
-    def sort(self, data: list[int], ascending: bool = True) -> list[int]:
-        """Sort the input list using quicksort algorithm.
-        
         Args:
-            data: List of integers to sort
-            ascending: If True sort in ascending order, else descending
-            
+            arr: List of elements to sort
+
         Returns:
-            list[int]: A new sorted list
+            Sorted list
         """
-        if len(data) <= 1:
-            return data.copy()  # Return copy to maintain consistency
-            
-        pivot = data[len(data) // 2]
-        
-        # Three-way partition (less, equal, greater)
-        left = [x for x in data if (x < pivot if ascending else x > pivot)]
-        middle = [x for x in data if x == pivot]
-        right = [x for x in data if (x > pivot if ascending else x < pivot)]
-        
-        return self.sort(left, ascending) + middle + self.sort(right, ascending)
+        if len(arr) <= 1:
+            return arr
+        pivot = arr[0]
+        left = [x for x in arr[1:] if x <= pivot]
+        right = [x for x in arr[1:] if x > pivot]
+        return QuickSort.sort(left) + [pivot] + QuickSort.sort(right)
+
+    def validate_input(self, arr):
+        """Validate input before sorting.
+
+        Args:
+            arr: List to validate
+
+        Returns:
+            True if valid
+        """
+        return isinstance(arr, list)

@@ -1,0 +1,40 @@
+************* Module Sorting_Package
+Sorting_Package\__init__.py:1:0: C0103: Module name "Sorting_Package" doesn't conform to snake_case naming style (invalid-name)
+************* Module Sorting_Package.main
+Sorting_Package\main.py:57:0: C0303: Trailing whitespace (trailing-whitespace)
+Sorting_Package\main.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+Sorting_Package\main.py:56:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module Sorting_Package.src.bubble_sort
+Sorting_Package\src\bubble_sort.py:22:0: C0304: Final newline missing (missing-final-newline)
+Sorting_Package\src\bubble_sort.py:4:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+************* Module Sorting_Package.src.merge_sort
+Sorting_Package\src\merge_sort.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+Sorting_Package\src\merge_sort.py:1:0: E0611: No name 'BaseSort' in module 'Sorting_Package.src.parent_abc' (no-name-in-module)
+Sorting_Package\src\merge_sort.py:4:0: C0115: Missing class docstring (missing-class-docstring)
+Sorting_Package\src\merge_sort.py:5:4: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module Sorting_Package.src.parent_abc
+Sorting_Package\src\parent_abc.py:29:0: C0304: Final newline missing (missing-final-newline)
+************* Module Sorting_Package.src.quick_sort
+Sorting_Package\src\quick_sort.py:35:0: C0304: Final newline missing (missing-final-newline)
+Sorting_Package\src\quick_sort.py:10:4: W0221: Number of parameters was 2 in 'SortingAlgorithm.sort' and is now 1 in overriding 'QuickSort.sort' method (arguments-differ)
+************* Module Sorting_Package.src.selection_sort
+Sorting_Package\src\selection_sort.py:6:0: C0303: Trailing whitespace (trailing-whitespace)
+Sorting_Package\src\selection_sort.py:20:0: C0303: Trailing whitespace (trailing-whitespace)
+Sorting_Package\src\selection_sort.py:26:62: C0303: Trailing whitespace (trailing-whitespace)
+Sorting_Package\src\selection_sort.py:31:0: C0303: Trailing whitespace (trailing-whitespace)
+Sorting_Package\src\selection_sort.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+Sorting_Package\src\selection_sort.py:2:0: E0611: No name 'BaseSort' in module 'Sorting_Package.src.parent_abc' (no-name-in-module)
+Sorting_Package\src\selection_sort.py:5:0: C0115: Missing class docstring (missing-class-docstring)
+Sorting_Package\src\selection_sort.py:5:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+************* Module Sorting_Package.src.sort_caller
+Sorting_Package\src\sort_caller.py:9:0: C0303: Trailing whitespace (trailing-whitespace)
+Sorting_Package\src\sort_caller.py:21:0: C0303: Trailing whitespace (trailing-whitespace)
+Sorting_Package\src\sort_caller.py:48:0: C0303: Trailing whitespace (trailing-whitespace)
+Sorting_Package\src\sort_caller.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+Sorting_Package\src\sort_caller.py:8:0: C0115: Missing class docstring (missing-class-docstring)
+Sorting_Package\src\sort_caller.py:20:4: C0116: Missing function or method docstring (missing-function-docstring)
+Sorting_Package\src\sort_caller.py:8:0: R0903: Too few public methods (1/2) (too-few-public-methods)
+
+------------------------------------------------------------------
+Your code has been rated at 8.14/10 (previous run: 7.62/10, +0.53)
+
