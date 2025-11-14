@@ -1,0 +1,28 @@
+************* Module Sorting_Package
+Sorting_Package\__init__.py:1:0: C0103: Module name "Sorting_Package" doesn't conform to snake_case naming style (invalid-name)
+************* Module Sorting_Package.main
+Sorting_Package\main.py:57:0: C0303: Trailing whitespace (trailing-whitespace)
+Sorting_Package\main.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+Sorting_Package\main.py:56:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module Sorting_Package.src.bubble_sort
+Sorting_Package\src\bubble_sort.py:34:0: C0304: Final newline missing (missing-final-newline)
+************* Module Sorting_Package.src.merge_sort
+Sorting_Package\src\merge_sort.py:59:0: C0304: Final newline missing (missing-final-newline)
+Sorting_Package\src\merge_sort.py:10:4: W0221: Number of parameters was 2 in 'SortingAlgorithm.sort' and is now 1 in overriding 'MergeSort.sort' method (arguments-differ)
+************* Module Sorting_Package.src.parent_abc
+Sorting_Package\src\parent_abc.py:29:0: C0304: Final newline missing (missing-final-newline)
+************* Module Sorting_Package.src.quick_sort
+Sorting_Package\src\quick_sort.py:35:0: C0304: Final newline missing (missing-final-newline)
+Sorting_Package\src\quick_sort.py:10:4: W0221: Number of parameters was 2 in 'SortingAlgorithm.sort' and is now 1 in overriding 'QuickSort.sort' method (arguments-differ)
+************* Module Sorting_Package.src.selection_sort
+Sorting_Package\src\selection_sort.py:37:0: C0304: Final newline missing (missing-final-newline)
+Sorting_Package\src\selection_sort.py:10:4: W0221: Number of parameters was 2 in 'SortingAlgorithm.sort' and is now 1 in overriding 'SelectionSort.sort' method (arguments-differ)
+************* Module Sorting_Package.src.shell_sort
+Sorting_Package\src\shell_sort.py:21:0: C0301: Line too long (102/100) (line-too-long)
+Sorting_Package\src\shell_sort.py:7:0: E0611: No name 'BaseSort' in module 'Sorting_Package.src.parent_abc' (no-name-in-module)
+************* Module Sorting_Package.src.sort_caller
+Sorting_Package\src\sort_caller.py:54:0: C0304: Final newline missing (missing-final-newline)
+
+------------------------------------------------------------------
+Your code has been rated at 8.61/10 (previous run: 8.93/10, -0.31)
+
