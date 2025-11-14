@@ -1,24 +1,29 @@
-
+"""Parent abstract base class for sorting algorithms."""
 
 from abc import ABC, abstractmethod
 
 
-class BaseSort(ABC):
-   
-    
+class SortingAlgorithm(ABC):
+    """Abstract base class defining the interface for sorting algorithms."""
+
     @abstractmethod
-    def sort(self, data: list[int], ascending: bool = True) -> list[int]:
-        """Sort the input list and return a new sorted list.
-        
-        All implementing classes must override this method to provide
-        their specific sorting algorithm implementation.
-        
+    def sort(self, arr):
+        """Sort the array using the implemented algorithm.
+
         Args:
-            data: List of integers to sort
-            ascending: If True, sort in ascending order; otherwise descending
-            
+            arr: List of elements to sort
+
         Returns:
-            list[int]: A new list containing the sorted elements. The original
-                      list should not be modified.
+            Sorted list
         """
-        pass
+
+    def validate_input(self, arr):
+        """Validate input array before sorting.
+
+        Args:
+            arr: List to validate
+
+        Returns:
+            True if valid, False otherwise
+        """
+        return isinstance(arr, list)
