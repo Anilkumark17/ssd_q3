@@ -1,32 +1,37 @@
+"""Selection sort implementation module."""
 
-from .parent_abc import BaseSort
+from Sorting_Package.src.parent_abc import SortingAlgorithm
 
 
-class SelectionSort(BaseSort):
-  
+class SelectionSort(SortingAlgorithm):
+    """Implements the selection sort algorithm."""
 
-    def sort(self, data: list[int], ascending: bool = True) -> list[int]:
-        """Sort the input list using selection sort algorithm.
-        
+    @staticmethod
+    def sort(arr):
+        """Sort array using selection sort algorithm.
+
         Args:
-            data: List of integers to sort
-            ascending: If True sort in ascending order, else descending
-            
+            arr: List of elements to sort
+
         Returns:
-            list[int]: A new sorted list, input remains unmodified
+            Sorted list
         """
-        arr = data.copy()
         n = len(arr)
-        
         for i in range(n):
-            # Find min/max element in unsorted portion
-            ext_index = i
+            min_idx = i
             for j in range(i + 1, n):
-                # Compare based on sort order
-                if ((ascending and arr[j] < arr[ext_index]) or 
-                    (not ascending and arr[j] > arr[ext_index])):
-                    ext_index = j
-            # Swap with first unsorted position
-            arr[i], arr[ext_index] = arr[ext_index], arr[i]
-            
+                if arr[j] < arr[min_idx]:
+                    min_idx = j
+            arr[i], arr[min_idx] = arr[min_idx], arr[i]
         return arr
+
+    def validate_input(self, arr):
+        """Validate input before sorting.
+
+        Args:
+            arr: List to validate
+
+        Returns:
+            True if valid
+        """
+        return isinstance(arr, list)
